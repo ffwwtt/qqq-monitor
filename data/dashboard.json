@@ -1,264 +1,264 @@
 {
-  "timestamp": "2026-11-28T03:45:14.065571+00:00",
+  "timestamp": "2026-12-01T00:50:20.384163+00:00",
   "data": {
     "QQQ": {
-      "price": 650.99,
-      "change_pct": 2.69,
-      "sma20": 663.51,
-      "sma50": 705.73,
-      "sma200": 683.69,
+      "price": 658.15,
+      "change_pct": 1.1,
+      "sma20": 661.9,
+      "sma50": 704.47,
+      "sma200": 683.98,
       "sma200_slope_up": true,
       "above_sma200": false,
       "above_sma50": false,
       "golden_cross": true,
-      "dist_sma200_pct": -4.78,
-      "rsi14": 48.8
+      "dist_sma200_pct": -3.78,
+      "rsi14": 44.5
     },
     "SPY": {
-      "price": 728.32,
-      "change_pct": 1.62,
-      "sma20": 738.28,
-      "sma50": 757.2,
-      "sma200": 733.34,
+      "price": 732.92,
+      "change_pct": 0.63,
+      "sma20": 737.14,
+      "sma50": 756.63,
+      "sma200": 733.6,
       "sma200_slope_up": true,
       "above_sma200": false,
       "above_sma50": false,
       "golden_cross": true,
-      "dist_sma200_pct": -0.68,
-      "rsi14": 47.7
+      "dist_sma200_pct": -0.09,
+      "rsi14": 42.8
     },
     "RSP": {
-      "price": 218.38,
-      "change_pct": 1.22,
-      "sma20": 217.51,
-      "sma50": 214.93,
-      "sma200": 209.48,
+      "price": 217.7,
+      "change_pct": -0.31,
+      "sma20": 217.48,
+      "sma50": 215.03,
+      "sma200": 209.56,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 4.25,
-      "rsi14": 53.4
+      "dist_sma200_pct": 3.88,
+      "rsi14": 44.5
     },
     "QQEW": {
-      "price": 142.45,
-      "change_pct": 2.65,
-      "sma20": 144.87,
-      "sma50": 154.32,
-      "sma200": 149.03,
+      "price": 143.66,
+      "change_pct": 0.85,
+      "sma20": 144.48,
+      "sma50": 154.04,
+      "sma200": 149.09,
       "sma200_slope_up": true,
       "above_sma200": false,
       "above_sma50": false,
       "golden_cross": true,
-      "dist_sma200_pct": -4.41,
-      "rsi14": 50.0
+      "dist_sma200_pct": -3.64,
+      "rsi14": 44.6
     },
     "VIX": {
-      "price": 23.81,
-      "change_pct": -11.16,
-      "sma20": 23.82,
-      "sma50": 19.43,
-      "sma200": 18.83,
+      "price": 21.96,
+      "change_pct": -7.77,
+      "sma20": 23.86,
+      "sma50": 19.57,
+      "sma200": 18.84,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 26.43,
-      "rsi14": 55.0
+      "dist_sma200_pct": 16.53,
+      "rsi14": 53.1
     },
     "VIX3M": {
-      "price": 23.82,
-      "change_pct": -9.4,
-      "sma20": 23.27,
-      "sma50": 20.48,
+      "price": 22.63,
+      "change_pct": -5.0,
+      "sma20": 23.36,
+      "sma50": 20.57,
       "sma200": 20.84,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": false,
-      "dist_sma200_pct": 14.29,
-      "rsi14": 48.6
+      "dist_sma200_pct": 8.57,
+      "rsi14": 53.6
     },
     "VIX9D": {
-      "price": 24.1,
-      "change_pct": -18.61,
-      "sma20": 24.02,
-      "sma50": 18.26,
-      "sma200": 17.57,
+      "price": 22.89,
+      "change_pct": -5.02,
+      "sma20": 24.2,
+      "sma50": 18.47,
+      "sma200": 17.58,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 37.2,
-      "rsi14": 47.6
+      "dist_sma200_pct": 30.19,
+      "rsi14": 52.6
     },
     "VVIX": {
-      "price": 107.84,
-      "change_pct": -6.53,
-      "sma20": 111.45,
-      "sma50": 100.11,
-      "sma200": 99.62,
+      "price": 100.91,
+      "change_pct": -6.43,
+      "sma20": 111.18,
+      "sma50": 100.38,
+      "sma200": 99.56,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 8.25,
-      "rsi14": 44.0
+      "dist_sma200_pct": 1.35,
+      "rsi14": 51.2
     },
     "MOVE": {
-      "price": 95.3,
-      "change_pct": -2.3,
-      "sma20": 97.53,
-      "sma50": 98.12,
-      "sma200": 81.01,
+      "price": 94.37,
+      "change_pct": -0.98,
+      "sma20": 97.57,
+      "sma50": 98.4,
+      "sma200": 81.16,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": false,
       "golden_cross": true,
-      "dist_sma200_pct": 17.64,
-      "rsi14": 47.6
+      "dist_sma200_pct": 16.28,
+      "rsi14": 51.6
     },
     "SKEW": {
-      "price": 145.9,
-      "change_pct": 2.7,
-      "sma20": 146.78,
+      "price": 148.46,
+      "change_pct": 1.75,
+      "sma20": 146.72,
       "sma50": 148.62,
-      "sma200": 144.79,
+      "sma200": 144.82,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": false,
       "golden_cross": true,
-      "dist_sma200_pct": 0.77,
-      "rsi14": 36.3
+      "dist_sma200_pct": 2.51,
+      "rsi14": 46.5
     },
     "MAGS": {
-      "price": 66.53,
-      "change_pct": 2.26,
-      "sma20": 67.24,
-      "sma50": 70.22,
-      "sma200": 66.57,
+      "price": 67.56,
+      "change_pct": 1.55,
+      "sma20": 67.19,
+      "sma50": 70.16,
+      "sma200": 66.6,
       "sma200_slope_up": true,
-      "above_sma200": false,
+      "above_sma200": true,
       "above_sma50": false,
       "golden_cross": true,
-      "dist_sma200_pct": -0.06,
-      "rsi14": 47.2
+      "dist_sma200_pct": 1.45,
+      "rsi14": 45.6
     },
     "HYG": {
-      "price": 76.61,
-      "change_pct": 0.12,
-      "sma20": 76.91,
-      "sma50": 77.19,
-      "sma200": 79.14,
+      "price": 76.62,
+      "change_pct": 0.01,
+      "sma20": 76.87,
+      "sma50": 77.15,
+      "sma200": 79.12,
       "sma200_slope_up": false,
       "above_sma200": false,
       "above_sma50": false,
       "golden_cross": false,
-      "dist_sma200_pct": -3.2,
-      "rsi14": 36.5
+      "dist_sma200_pct": -3.16,
+      "rsi14": 28.1
     },
     "JNK": {
-      "price": 91.9,
-      "change_pct": 0.16,
-      "sma20": 92.29,
-      "sma50": 92.7,
-      "sma200": 95.23,
+      "price": 91.94,
+      "change_pct": 0.04,
+      "sma20": 92.24,
+      "sma50": 92.65,
+      "sma200": 95.2,
       "sma200_slope_up": false,
       "above_sma200": false,
       "above_sma50": false,
       "golden_cross": false,
-      "dist_sma200_pct": -3.49,
-      "rsi14": 35.7
+      "dist_sma200_pct": -3.42,
+      "rsi14": 28.9
     },
     "TLT": {
-      "price": 81.27,
-      "change_pct": -1.18,
-      "sma20": 81.04,
-      "sma50": 80.12,
-      "sma200": 84.0,
+      "price": 81.51,
+      "change_pct": 0.3,
+      "sma20": 81.02,
+      "sma50": 80.13,
+      "sma200": 83.96,
       "sma200_slope_up": false,
       "above_sma200": false,
       "above_sma50": true,
       "golden_cross": false,
-      "dist_sma200_pct": -3.25,
-      "rsi14": 45.3
+      "dist_sma200_pct": -2.92,
+      "rsi14": 46.8
     },
     "IEF": {
-      "price": 91.66,
-      "change_pct": -0.43,
-      "sma20": 91.24,
-      "sma50": 90.54,
-      "sma200": 93.41,
+      "price": 91.63,
+      "change_pct": -0.03,
+      "sma20": 91.23,
+      "sma50": 90.56,
+      "sma200": 93.39,
       "sma200_slope_up": false,
       "above_sma200": false,
       "above_sma50": true,
       "golden_cross": false,
       "dist_sma200_pct": -1.88,
-      "rsi14": 47.7
+      "rsi14": 48.0
     },
     "LQD": {
-      "price": 104.0,
-      "change_pct": -0.28,
-      "sma20": 103.76,
-      "sma50": 103.42,
-      "sma200": 107.04,
+      "price": 103.97,
+      "change_pct": -0.03,
+      "sma20": 103.75,
+      "sma50": 103.4,
+      "sma200": 107.0,
       "sma200_slope_up": false,
       "above_sma200": false,
       "above_sma50": true,
       "golden_cross": false,
-      "dist_sma200_pct": -2.84,
-      "rsi14": 44.1
+      "dist_sma200_pct": -2.83,
+      "rsi14": 42.0
     },
     "SHY": {
-      "price": 81.62,
-      "change_pct": -0.02,
-      "sma20": 81.46,
+      "price": 81.53,
+      "change_pct": -0.11,
+      "sma20": 81.45,
       "sma50": 81.34,
-      "sma200": 81.98,
+      "sma200": 81.97,
       "sma200_slope_up": false,
       "above_sma200": false,
       "above_sma50": true,
       "golden_cross": false,
-      "dist_sma200_pct": -0.44,
-      "rsi14": 49.5
+      "dist_sma200_pct": -0.54,
+      "rsi14": 47.4
     },
     "DXY": {
-      "price": 104.01,
-      "change_pct": 0.33,
-      "sma20": 102.93,
-      "sma50": 102.21,
-      "sma200": 100.15,
+      "price": 104.42,
+      "change_pct": 0.4,
+      "sma20": 103.06,
+      "sma50": 102.29,
+      "sma200": 100.18,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 3.86,
-      "rsi14": 68.6
+      "dist_sma200_pct": 4.23,
+      "rsi14": 81.7
     },
     "GLD": {
-      "price": 334.4,
-      "change_pct": 2.12,
-      "sma20": 352.33,
-      "sma50": 369.76,
-      "sma200": 403.17,
+      "price": 332.15,
+      "change_pct": -0.67,
+      "sma20": 351.15,
+      "sma50": 368.38,
+      "sma200": 402.57,
       "sma200_slope_up": false,
       "above_sma200": false,
       "above_sma50": false,
       "golden_cross": false,
-      "dist_sma200_pct": -17.06,
-      "rsi14": 29.2
+      "dist_sma200_pct": -17.49,
+      "rsi14": 22.7
     }
   },
   "ratios": {
-    "VIX_VIX3M": 1.0,
+    "VIX_VIX3M": 0.97,
     "VIX_in_backwardation": false,
-    "HYG_IEF": 0.8358,
-    "JNK_TLT": 1.1308,
-    "QQQ_QQEW": 4.57,
-    "MAGS_RSP": 0.3047
+    "HYG_IEF": 0.8362,
+    "JNK_TLT": 1.128,
+    "QQQ_QQEW": 4.5813,
+    "MAGS_RSP": 0.3103
   },
   "scoring": {
-    "total_score": -5,
+    "total_score": -4,
     "regime": "减仓防御",
     "position_suggestion": "QQQ 20% + 现金 60% + TLT 20%",
     "color": "danger",
@@ -273,12 +273,12 @@
         "max": 4
       },
       "layer2_volatility": {
-        "score": -2,
+        "score": -1,
         "name": "波动率-情绪",
         "details": [
-          "💡 VIX 23.8 略高 (0)",
-          "❌ VIX/VIX3M 1.0 backwardation (-2)",
-          "💡 MOVE 95 (0)"
+          "💡 VIX 22.0 略高 (0)",
+          "⚠️ VIX/VIX3M 0.97 接近倒挂 (-1)",
+          "💡 MOVE 94 (0)"
         ],
         "max": 5
       },
@@ -286,7 +286,7 @@
         "score": 0,
         "name": "内部结构",
         "details": [
-          "💡 QQQ/QQEW = 4.570"
+          "💡 QQQ/QQEW = 4.581"
         ],
         "max": 3
       },
@@ -303,12 +303,6 @@
   },
   "history": {
     "QQQ": [
-      {
-        "date": "2026-06-09",
-        "close": 706.32,
-        "sma50": null,
-        "sma200": null
-      },
       {
         "date": "2026-06-10",
         "close": 692.21,
@@ -600,7 +594,7 @@
       {
         "date": "2026-08-19",
         "close": 715.33,
-        "sma50": 712.12,
+        "sma50": null,
         "sma200": null
       },
       {
@@ -1022,15 +1016,15 @@
         "close": 650.99,
         "sma50": 705.72,
         "sma200": null
+      },
+      {
+        "date": "2026-11-30",
+        "close": 658.15,
+        "sma50": 704.47,
+        "sma200": null
       }
     ],
     "VIX": [
-      {
-        "date": "2026-06-15",
-        "close": 16.2,
-        "sma50": null,
-        "sma200": null
-      },
       {
         "date": "2026-06-16",
         "close": 16.41,
@@ -1322,7 +1316,7 @@
       {
         "date": "2026-08-25",
         "close": 15.45,
-        "sma50": 16.65,
+        "sma50": null,
         "sma200": null
       },
       {
@@ -1731,6 +1725,12 @@
         "date": "2026-11-27",
         "close": 23.81,
         "sma50": 19.43,
+        "sma200": null
+      },
+      {
+        "date": "2026-11-30",
+        "close": 21.96,
+        "sma50": 19.57,
         "sma200": null
       }
     ]
