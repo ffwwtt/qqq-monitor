@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T09:58:19.573761+00:00",
+  "timestamp": "2026-12-02T11:36:10.061564+00:00",
   "data": {
     "QQQ": {
       "price": 670.01,
@@ -54,17 +54,17 @@
       "rsi14": 49.8
     },
     "VIX": {
-      "price": 19.77,
-      "change_pct": 2.65,
+      "price": 19.69,
+      "change_pct": 2.23,
       "sma20": 23.94,
       "sma50": 19.76,
       "sma200": 18.84,
       "sma200_slope_up": true,
       "above_sma200": true,
-      "above_sma50": true,
+      "above_sma50": false,
       "golden_cross": true,
-      "dist_sma200_pct": 4.92,
-      "rsi14": 51.3
+      "dist_sma200_pct": 4.5,
+      "rsi14": 51.2
     },
     "VIX3M": {
       "price": 20.78,
@@ -232,8 +232,8 @@
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 4.44,
-      "rsi14": 76.3
+      "dist_sma200_pct": 4.43,
+      "rsi14": 76.2
     },
     "GLD": {
       "price": 330.62,
@@ -250,7 +250,7 @@
     }
   },
   "ratios": {
-    "VIX_VIX3M": 0.951,
+    "VIX_VIX3M": 0.948,
     "VIX_in_backwardation": false,
     "HYG_IEF": 0.8422,
     "JNK_TLT": 1.1443,
@@ -258,7 +258,7 @@
     "MAGS_RSP": 0.3129
   },
   "scoring": {
-    "total_score": -2,
+    "total_score": -1,
     "regime": "中性",
     "position_suggestion": "QQQ 40% + 现金 60%",
     "color": "warning",
@@ -273,11 +273,11 @@
         "max": 4
       },
       "layer2_volatility": {
-        "score": 0,
+        "score": 1,
         "name": "波动率-情绪",
         "details": [
-          "✅ VIX 19.8 正常 (+1)",
-          "⚠️ VIX/VIX3M 0.951 接近倒挂 (-1)",
+          "✅ VIX 19.7 正常 (+1)",
+          "💡 VIX/VIX3M 0.948 (0)",
           "💡 MOVE 91 (0)"
         ],
         "max": 5
@@ -1730,7 +1730,7 @@
       },
       {
         "date": "2026-12-02",
-        "close": 19.77,
+        "close": 19.69,
         "sma50": 19.76,
         "sma200": null
       }
