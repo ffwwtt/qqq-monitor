@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T08:46:41.649268+00:00",
+  "timestamp": "2026-12-04T10:29:44.133396+00:00",
   "data": {
     "QQQ": {
       "price": 672.16,
@@ -54,17 +54,17 @@
       "rsi14": 46.6
     },
     "VIX": {
-      "price": 21.36,
-      "change_pct": 15.71,
-      "sma20": 23.17,
-      "sma50": 19.92,
+      "price": 20.71,
+      "change_pct": 12.19,
+      "sma20": 23.14,
+      "sma50": 19.91,
       "sma200": 18.83,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 13.42,
-      "rsi14": 48.0
+      "dist_sma200_pct": 9.99,
+      "rsi14": 47.1
     },
     "VIX3M": {
       "price": 20.31,
@@ -223,17 +223,17 @@
       "rsi14": 48.2
     },
     "DXY": {
-      "price": 105.12,
-      "change_pct": 0.08,
-      "sma20": 103.71,
+      "price": 105.26,
+      "change_pct": 0.21,
+      "sma20": 103.72,
       "sma50": 102.62,
-      "sma200": 100.33,
+      "sma200": 100.34,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 4.77,
-      "rsi14": 75.8
+      "dist_sma200_pct": 4.91,
+      "rsi14": 76.8
     },
     "GLD": {
       "price": 342.82,
@@ -250,7 +250,7 @@
     }
   },
   "ratios": {
-    "VIX_VIX3M": 1.052,
+    "VIX_VIX3M": 1.02,
     "VIX_in_backwardation": true,
     "HYG_IEF": 0.8445,
     "JNK_TLT": 1.1461,
@@ -276,8 +276,8 @@
         "score": -2,
         "name": "波动率-情绪",
         "details": [
-          "💡 VIX 21.4 略高 (0)",
-          "❌ VIX/VIX3M 1.052 backwardation (-2)",
+          "💡 VIX 20.7 略高 (0)",
+          "❌ VIX/VIX3M 1.02 backwardation (-2)",
           "💡 MOVE 93 (0)"
         ],
         "max": 5
@@ -1736,8 +1736,8 @@
       },
       {
         "date": "2026-12-04",
-        "close": 21.36,
-        "sma50": 19.92,
+        "close": 20.71,
+        "sma50": 19.91,
         "sma200": null
       }
     ]
