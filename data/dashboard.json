@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T21:23:16.576644+00:00",
+  "timestamp": "2026-12-05T02:44:38.283043+00:00",
   "data": {
     "QQQ": {
       "price": 654.41,
@@ -28,8 +28,8 @@
       "rsi14": 40.4
     },
     "RSP": {
-      "price": 219.83,
-      "change_pct": -0.05,
+      "price": 219.78,
+      "change_pct": -0.07,
       "sma20": 217.41,
       "sma50": 215.65,
       "sma200": 209.89,
@@ -37,8 +37,8 @@
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 4.73,
-      "rsi14": 47.6
+      "dist_sma200_pct": 4.71,
+      "rsi14": 47.5
     },
     "QQEW": {
       "price": 144.77,
@@ -54,56 +54,56 @@
       "rsi14": 44.9
     },
     "VIX": {
-      "price": 21.84,
-      "change_pct": 18.31,
-      "sma20": 23.2,
+      "price": 21.67,
+      "change_pct": 17.39,
+      "sma20": 23.19,
       "sma50": 19.93,
       "sma200": 18.83,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 15.96,
-      "rsi14": 48.6
+      "dist_sma200_pct": 15.06,
+      "rsi14": 48.4
     },
     "VIX3M": {
-      "price": 22.6,
-      "change_pct": 11.28,
-      "sma20": 23.2,
+      "price": 22.54,
+      "change_pct": 10.98,
+      "sma20": 23.19,
       "sma50": 20.8,
       "sma200": 20.83,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": false,
-      "dist_sma200_pct": 8.5,
-      "rsi14": 53.8
+      "dist_sma200_pct": 8.22,
+      "rsi14": 53.6
     },
     "VIX9D": {
-      "price": 22.86,
-      "change_pct": 27.07,
-      "sma20": 23.49,
+      "price": 22.55,
+      "change_pct": 25.35,
+      "sma20": 23.48,
       "sma50": 18.97,
       "sma200": 17.58,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 30.02,
-      "rsi14": 54.0
+      "dist_sma200_pct": 28.27,
+      "rsi14": 53.8
     },
     "VVIX": {
-      "price": 102.0,
-      "change_pct": 15.67,
-      "sma20": 107.37,
-      "sma50": 100.76,
+      "price": 101.44,
+      "change_pct": 15.04,
+      "sma20": 107.34,
+      "sma50": 100.75,
       "sma200": 99.18,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 2.84,
-      "rsi14": 50.2
+      "dist_sma200_pct": 2.28,
+      "rsi14": 50.0
     },
     "MOVE": {
       "price": 90.43,
@@ -119,17 +119,17 @@
       "rsi14": 40.0
     },
     "SKEW": {
-      "price": 155.07,
-      "change_pct": 1.49,
-      "sma20": 147.06,
-      "sma50": 149.17,
-      "sma200": 145.03,
+      "price": 152.23,
+      "change_pct": -1.83,
+      "sma20": 147.2,
+      "sma50": 149.29,
+      "sma200": 145.09,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 6.92,
-      "rsi14": 58.2
+      "dist_sma200_pct": 4.92,
+      "rsi14": 58.5
     },
     "MAGS": {
       "price": 65.4,
@@ -223,8 +223,8 @@
       "rsi14": 52.8
     },
     "DXY": {
-      "price": 104.93,
-      "change_pct": -0.1,
+      "price": 104.94,
+      "change_pct": -0.09,
       "sma20": 103.7,
       "sma50": 102.62,
       "sma200": 100.33,
@@ -232,8 +232,8 @@
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 4.58,
-      "rsi14": 72.8
+      "dist_sma200_pct": 4.6,
+      "rsi14": 73.1
     },
     "GLD": {
       "price": 346.91,
@@ -250,12 +250,12 @@
     }
   },
   "ratios": {
-    "VIX_VIX3M": 0.966,
+    "VIX_VIX3M": 0.961,
     "VIX_in_backwardation": false,
     "HYG_IEF": 0.8401,
     "JNK_TLT": 1.1369,
     "QQQ_QQEW": 4.5203,
-    "MAGS_RSP": 0.2975
+    "MAGS_RSP": 0.2976
   },
   "scoring": {
     "total_score": -4,
@@ -276,8 +276,8 @@
         "score": -1,
         "name": "波动率-情绪",
         "details": [
-          "💡 VIX 21.8 略高 (0)",
-          "⚠️ VIX/VIX3M 0.966 接近倒挂 (-1)",
+          "💡 VIX 21.7 略高 (0)",
+          "⚠️ VIX/VIX3M 0.961 接近倒挂 (-1)",
           "💡 MOVE 90 (0)"
         ],
         "max": 5
@@ -1735,7 +1735,7 @@
       },
       {
         "date": "2026-12-04",
-        "close": 21.84,
+        "close": 21.67,
         "sma50": 19.93,
         "sma200": null
       }
