@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T09:20:33.770445+00:00",
+  "timestamp": "2026-12-15T10:35:11.854389+00:00",
   "data": {
     "QQQ": {
       "price": 631.8,
@@ -54,17 +54,17 @@
       "rsi14": 50.2
     },
     "VIX": {
-      "price": 23.6,
-      "change_pct": -4.1,
-      "sma20": 24.2,
-      "sma50": 20.98,
+      "price": 24.02,
+      "change_pct": -2.4,
+      "sma20": 24.22,
+      "sma50": 20.99,
       "sma200": 18.92,
       "sma200_slope_up": true,
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 24.74,
-      "rsi14": 41.7
+      "dist_sma200_pct": 26.94,
+      "rsi14": 42.3
     },
     "VIX3M": {
       "price": 25.06,
@@ -223,8 +223,8 @@
       "rsi14": 43.9
     },
     "DXY": {
-      "price": 105.94,
-      "change_pct": 0.02,
+      "price": 105.96,
+      "change_pct": 0.03,
       "sma20": 104.59,
       "sma50": 103.13,
       "sma200": 100.59,
@@ -232,8 +232,8 @@
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 5.31,
-      "rsi14": 78.7
+      "dist_sma200_pct": 5.33,
+      "rsi14": 78.8
     },
     "GLD": {
       "price": 335.36,
@@ -250,7 +250,7 @@
     }
   },
   "ratios": {
-    "VIX_VIX3M": 0.942,
+    "VIX_VIX3M": 0.958,
     "VIX_in_backwardation": false,
     "HYG_IEF": 0.8269,
     "JNK_TLT": 1.1059,
@@ -258,7 +258,7 @@
     "MAGS_RSP": 0.2964
   },
   "scoring": {
-    "total_score": -3,
+    "total_score": -4,
     "regime": "减仓防御",
     "position_suggestion": "QQQ 20% + 现金 60% + TLT 20%",
     "color": "danger",
@@ -273,11 +273,11 @@
         "max": 4
       },
       "layer2_volatility": {
-        "score": 0,
+        "score": -1,
         "name": "波动率-情绪",
         "details": [
-          "💡 VIX 23.6 略高 (0)",
-          "💡 VIX/VIX3M 0.942 (0)",
+          "💡 VIX 24.0 略高 (0)",
+          "⚠️ VIX/VIX3M 0.958 接近倒挂 (-1)",
           "💡 MOVE 92 (0)"
         ],
         "max": 5
@@ -1735,8 +1735,8 @@
       },
       {
         "date": "2026-12-15",
-        "close": 23.6,
-        "sma50": 20.98,
+        "close": 24.02,
+        "sma50": 20.99,
         "sma200": null
       }
     ]
