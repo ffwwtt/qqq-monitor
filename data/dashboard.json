@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T21:50:33.560445+00:00",
+  "timestamp": "2026-12-19T00:03:12.546212+00:00",
   "data": {
     "QQQ": {
       "price": 677.9,
@@ -119,17 +119,17 @@
       "rsi14": 40.1
     },
     "SKEW": {
-      "price": 141.01,
-      "change_pct": 1.07,
-      "sma20": 143.92,
-      "sma50": 148.87,
-      "sma200": 144.81,
+      "price": 147.39,
+      "change_pct": 4.52,
+      "sma20": 144.24,
+      "sma50": 148.83,
+      "sma200": 144.77,
       "sma200_slope_up": false,
-      "above_sma200": false,
+      "above_sma200": true,
       "above_sma50": false,
       "golden_cross": true,
-      "dist_sma200_pct": -2.62,
-      "rsi14": 44.8
+      "dist_sma200_pct": 1.81,
+      "rsi14": 49.0
     },
     "MAGS": {
       "price": 66.39,
@@ -223,8 +223,8 @@
       "rsi14": 33.1
     },
     "DXY": {
-      "price": 106.46,
-      "change_pct": 0.38,
+      "price": 106.44,
+      "change_pct": 0.37,
       "sma20": 104.97,
       "sma50": 103.39,
       "sma200": 100.7,
@@ -232,8 +232,8 @@
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 5.71,
-      "rsi14": 71.1
+      "dist_sma200_pct": 5.7,
+      "rsi14": 71.0
     },
     "GLD": {
       "price": 333.99,
