@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T19:25:20.962830+00:00",
+  "timestamp": "2026-12-24T23:40:46.007211+00:00",
   "data": {
     "QQQ": {
       "price": 680.84,
@@ -106,8 +106,8 @@
       "rsi14": 32.7
     },
     "MOVE": {
-      "price": 82.74,
-      "change_pct": -2.71,
+      "price": 82.73,
+      "change_pct": -2.72,
       "sma20": 89.55,
       "sma50": 95.05,
       "sma200": 82.89,
@@ -115,7 +115,7 @@
       "above_sma200": false,
       "above_sma50": false,
       "golden_cross": true,
-      "dist_sma200_pct": -0.18,
+      "dist_sma200_pct": -0.19,
       "rsi14": 37.6
     },
     "SKEW": {
