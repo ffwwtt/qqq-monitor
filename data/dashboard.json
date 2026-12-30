@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T01:38:31.967223+00:00",
+  "timestamp": "2026-12-30T01:45:03.554755+00:00",
   "data": {
     "QQQ": {
       "price": NaN,
@@ -223,8 +223,8 @@
       "rsi14": NaN
     },
     "DXY": {
-      "price": 106.82,
-      "change_pct": 0.4,
+      "price": 106.81,
+      "change_pct": 0.39,
       "sma20": 105.66,
       "sma50": 103.87,
       "sma200": 100.91,
@@ -232,7 +232,7 @@
       "above_sma200": true,
       "above_sma50": true,
       "golden_cross": true,
-      "dist_sma200_pct": 5.86,
+      "dist_sma200_pct": 5.85,
       "rsi14": 70.4
     },
     "GLD": {
